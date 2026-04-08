@@ -17,13 +17,14 @@ The overall architecture, however, is structured to support real-time video sour
 
 ## 🧩 System Architecture
 
-The system consists of three independently developed components:
+The system consists of four independently developed components:
 
 | Component | Responsibility | Repository |
 |---------|----------------|------------|
 | **Frontend** | Dashboard UI for monitoring system status and visualised data | https://github.com/JinLee0811/smart-farm-frontend |
 | **Backend** | API service for data ingestion, processing, and alert logic | https://github.com/JinLee0811/smart-farm-backend |
-| **ML Service** | Video-based behaviour detection and analytics | https://github.com/JinLee0811/smart-farm-ml-service |
+| **ML Service** | Service layer that packages inference outputs for backend integration (API/pipeline oriented) | https://github.com/JinLee0811/smart-farm-ml-service |
+| **AI Prototype** | YOLO-based cattle detection prototype used for CV baseline experiments and model validation | https://github.com/Irene3104/smart-farm-ai-portfolio |
 
 Each component can be developed and tested independently, reflecting a modular, service-oriented design.
 
@@ -31,14 +32,17 @@ Each component can be developed and tested independently, reflecting a modular, 
 
 ## 🔄 Data Flow (High-level)
 
-Video Input → ML Service (Detection)
+Video Input -> AI Prototype (Detection Baseline)
+↓
+ML Service (Service Packaging / Integration Format)
 ↓
 Backend API (Processing & Alerts)
 ↓
 Frontend Dashboard (Visualisation)
 
-- Video input is processed as a continuous stream to **simulate real-time behaviour detection**
-- Detected events are sent to the backend for processing and state management
+- AI Prototype validates raw detection quality from input videos
+- ML Service transforms detection outputs into backend-friendly data flow (service/API integration layer)
+- Backend processes events, manages state, and applies alert logic
 - The frontend visualises system status, alerts, and monitoring results
 
 ---
@@ -90,4 +94,4 @@ This project demonstrates:
 ## 📫 Contact
 
 For questions or further discussion:  
-**jinlee.engineer@gmail.com**
+**sjyono@gmail.com**
