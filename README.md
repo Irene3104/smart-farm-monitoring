@@ -21,9 +21,9 @@ The system consists of four independently developed components:
 
 | Component | Responsibility | Repository |
 |---------|----------------|------------|
-| **Frontend** | Dashboard UI for monitoring system status and visualised data | https://github.com/JinLee0811/smart-farm-frontend |
-| **Backend** | API service for data ingestion, processing, and alert logic | https://github.com/JinLee0811/smart-farm-backend |
-| **ML Service** | Service layer that packages inference outputs for backend integration (API/pipeline oriented) | https://github.com/JinLee0811/smart-farm-ml-service |
+| **Frontend** | Dashboard UI for monitoring system status and visualised data | https://github.com/Irene3104/smart-farm-frontend-portfolio |
+| **Backend** | API service for data ingestion, processing, and alert logic | https://github.com/Irene3104/smart-farm-backend |
+| **ML Service** | Service layer that packages inference outputs for backend integration (API/pipeline oriented) | https://github.com/Irene3104/smart-farm-ml-service |
 | **AI Prototype** | YOLO-based cattle detection prototype used for CV baseline experiments and model validation | https://github.com/Irene3104/smart-farm-ai-portfolio |
 
 Each component can be developed and tested independently, reflecting a modular, service-oriented design.
